@@ -1,4 +1,10 @@
-# DOT
+<p align="center">
+  <img src="assets/logo.svg" width="120" alt="dot logo" />
+</p>
+
+<h1 align="center">dot</h1>
+
+<p align="center">hyprland dotfiles · waybar · rofi · kitty · zsh · pywal</p>
 
 ![Main Screenshot](./Screenshots/Screenshot5.png)
 

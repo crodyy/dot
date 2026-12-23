@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="dot logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b1b"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="110" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="110" fill="url(#glow)"/>
+  <rect x="16.75" y="16.75" width="478.5" height="478.5" rx="109.25" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+  <path fill="#ffffff" d="M 352 246 C 351 267.3, 335.3 303.7, 318 320 C 300.7 336.3, 270.7 344, 248 344 C 225.3 344, 196.7 335.7, 182 320 C 167.3 304.3, 158.7 272.7, 160 250 C 161.3 227.3, 173.3 198.3, 190 184 C 206.7 169.7, 237.7 162.7, 260 164 C 282.3 165.3, 308.7 178.3, 324 192 C 339.3 205.7, 353 224.7, 352 246 Z"/>
+</svg>
